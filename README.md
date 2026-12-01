@@ -6,6 +6,11 @@ Play supported Wii and GameCube games on the AYN Thor, with a companion on its l
 
 ## WiiDS 2.0
 
+[![Downloads](https://img.shields.io/github/downloads/Maddex712/WiiDS/total?label=Downloads&color=brightgreen)](https://github.com/Maddex712/WiiDS/releases)
+[![Latest release](https://img.shields.io/github/v/release/Maddex712/WiiDS?label=Release)](https://github.com/Maddex712/WiiDS/releases/latest)
+
+[![Download WiiDS](https://img.shields.io/badge/Download-WiiDS-008CFF?style=for-the-badge)](https://github.com/Maddex712/WiiDS/releases/latest)
+
 [Download WiiDS 2.0 for ARM64](https://github.com/Maddex712/WiiDS/releases/download/v2.0.0/WiiDS-2.0-arm64.apk) · [Full 2.0 release notes](docs/releases/2.0.md)
 
 The new **Wii Home Menu** gives each game and mod its own channel. The highlighted banner animates while its preview stays open on the lower screen. Choose the light or charcoal theme under **WiiDS Settings → Menu Theme**. The APK includes the channel art and new menu music by **Noctron**.
