@@ -22,10 +22,10 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 ## Featured in
 
 - **YouTube** · [WULFF DEN’s dual-screen apps roundup (11:46)](https://www.youtube.com/watch?v=dAiuG2A-wkc&t=706s) · [EZ167’s dual-screen walkthrough (1:36)](https://www.youtube.com/watch?v=NQ822hS4EO0&t=96s)
-- **WiiDS videos** · [Introducing WiiDS on the AYN Thor](https://www.youtube.com/watch?v=kOvvHTPLPhI) · [Dual-screen gameplay Short](https://www.youtube.com/shorts/7g2Kr8G6dxM)
+- **WiiDS videos** · [Introducing WiiDS on the AYN Thor](https://www.youtube.com/watch?v=kOvvHTPLPhI) · [Dual-screen gameplay Short](https://www.youtube.com/shorts/7g2Kr8G6dxM) · [WiiDS gameplay on TikTok](https://www.tiktok.com/@wiids712/video/7706984156399455518)
 - **TikTok · @jaydvers** · [Wii dual screen on the AYN Thor](https://www.tiktok.com/@jaydvers/video/7700225972964003073)
 - **TikTok · @thortok64** · [Wii Games with dual screen on the AYN Thor](https://www.tiktok.com/@thortok64/video/7700144531538201886)
-- **TikTok** · The Somber Gamer ([WiiDS showcase](https://www.tiktok.com/@thesombergamer/video/7707710287230553374) · [Retro Rewind](https://www.tiktok.com/@thesombergamer/video/7709528564244172062)) · [Wii and GameCube games across both screens](https://www.tiktok.com/@wiids712/video/7706984156399455518)
+- **TikTok · The Somber Gamer** · [WiiDS showcase](https://www.tiktok.com/@thesombergamer/video/7707710287230553374) · [Retro Rewind](https://www.tiktok.com/@thesombergamer/video/7709528564244172062)
 - **Instagram** · The Somber Gamer ([WiiDS showcase](https://www.instagram.com/thesombergamer/reel/DfsJ41AIkBn/) · [Retro Rewind](https://www.instagram.com/thesombergamer/reel/Df4wQ46xI1d/))
 - **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
 - **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
