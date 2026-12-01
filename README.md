@@ -1,14 +1,12 @@
-# WiiDS
-
 <!-- WiiDS README rule. Lead the WiiDS GitHub README with the latest major public release and one or two genuine screenshots of what’s new. Keep the game screenshots and replace old main-menu screenshots with current ones. Summarize older additions in a short “Past update additions” bullet list near the bottom and link to the full release notes. Carry this rule into every WiiDS handoff. -->
-
-Play supported Wii and GameCube games on the AYN Thor, with a companion on its lower screen.
-
-## WiiDS 2.0
 
 <p align="center">
   <img src="docs/images/wiids-minimal-logo.png" width="128" alt="WiiDS logo">
 </p>
+
+<h1 align="center">WiiDS</h1>
+
+<p align="center">Play supported Wii and GameCube games on the AYN Thor, with a companion on its lower screen.</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/WiiDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/WiiDS?label=Stars&amp;logo=github" alt="Stars"></a>
@@ -21,6 +19,8 @@ Play supported Wii and GameCube games on the AYN Thor, with a companion on its l
   <a href="https://discord.gg/vTEKP8wpQm"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join the WiiDS Discord"></a>
   <a href="https://buymeacoffee.com/maddex712"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
+
+## WiiDS 2.0
 
 [Download WiiDS 2.0 for ARM64](https://github.com/Maddex712/WiiDS/releases/download/v2.0.0/WiiDS-2.0-arm64.apk) · [Full 2.0 release notes](docs/releases/2.0.md)
 
