@@ -6,10 +6,21 @@ Play supported Wii and GameCube games on the AYN Thor, with a companion on its l
 
 ## WiiDS 2.0
 
-[![Downloads](https://img.shields.io/github/downloads/Maddex712/WiiDS/total?label=Downloads&color=brightgreen)](https://github.com/Maddex712/WiiDS/releases)
-[![Latest release](https://img.shields.io/github/v/release/Maddex712/WiiDS?label=Release)](https://github.com/Maddex712/WiiDS/releases/latest)
+<p align="center">
+  <img src="docs/images/wiids-minimal-logo.png" width="128" alt="WiiDS logo">
+</p>
 
-[![Download WiiDS](https://img.shields.io/badge/Download-WiiDS-008CFF?style=for-the-badge)](https://github.com/Maddex712/WiiDS/releases/latest)
+<p align="center">
+  <a href="https://github.com/Maddex712/WiiDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/WiiDS?label=Stars&amp;logo=github" alt="Stars"></a>
+  <a href="https://github.com/Maddex712/WiiDS/releases"><img src="https://img.shields.io/github/downloads/Maddex712/WiiDS/total?label=Downloads&amp;color=brightgreen" alt="Downloads"></a>
+  <a href="https://github.com/Maddex712/WiiDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/WiiDS?label=Release" alt="Latest release"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Maddex712/WiiDS/releases/latest"><img src="https://img.shields.io/badge/Download-WiiDS-008CFF?style=for-the-badge" alt="Download WiiDS"></a>
+  <a href="https://discord.gg/vTEKP8wpQm"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join the WiiDS Discord"></a>
+  <a href="https://buymeacoffee.com/maddex712"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
+</p>
 
 [Download WiiDS 2.0 for ARM64](https://github.com/Maddex712/WiiDS/releases/download/v2.0.0/WiiDS-2.0-arm64.apk) · [Full 2.0 release notes](docs/releases/2.0.md)
 
