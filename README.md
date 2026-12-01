@@ -1,7 +1,7 @@
 <!-- WiiDS README rule. Lead the WiiDS GitHub README with the latest major public release and one or two genuine screenshots of what’s new. Keep the game screenshots and replace old main-menu screenshots with current ones. Summarize older additions in a short “Past update additions” bullet list near the bottom and link to the full release notes. Carry this rule into every WiiDS handoff. -->
 
 <p align="center">
-  <img src="docs/images/wiids-minimal-logo.png" width="128" alt="WiiDS logo">
+  <img src="docs/images/wiids-logo-round.png" width="128" alt="WiiDS logo">
 </p>
 
 <h1 align="center">WiiDS</h1>
