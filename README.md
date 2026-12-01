@@ -20,16 +20,22 @@
   <a href="https://buymeacoffee.com/maddex712"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#games">Supported games</a> ·
+  <a href="docs/releases/2.0.md">Release notes</a>
+</p>
+
 ## WiiDS 2.0
-
-[Download WiiDS 2.0 for ARM64](https://github.com/Maddex712/WiiDS/releases/download/v2.0.0/WiiDS-2.0-arm64.apk) · [Full 2.0 release notes](docs/releases/2.0.md)
-
-The new **Wii Home Menu** gives each game and mod its own channel. The highlighted banner animates while its preview stays open on the lower screen. Choose the light or charcoal theme under **WiiDS Settings → Menu Theme**. The APK includes the channel art and new menu music by **Noctron**.
 
 <p align="center">
   <img src="docs/images/wiids-2.0-home-menu-light.png" width="390" alt="WiiDS 2.0 light Wii Home Menu on the AYN Thor, with Super Mario Eclipse highlighted in the channel grid">
   <img src="docs/images/wiids-2.0-home-menu-dark.png" width="390" alt="WiiDS 2.0 dark Wii Home Menu on the AYN Thor, with Super Mario Eclipse highlighted in blue on the charcoal channel grid">
 </p>
+
+<p align="center"><em>Wii Home Menu in the light and charcoal themes.</em></p>
+
+The new **Wii Home Menu** gives each game and mod its own channel. The highlighted banner animates while its preview stays open on the lower screen. Choose the light or charcoal theme under **WiiDS Settings → Menu Theme**. The APK includes the channel art and new menu music by **Noctron**.
 
 - **Pokémon XD and Pokémon XG** have separate channels, settings and saves, with battle and party menus on the lower screen.
 - **Pokémon Colosseum** puts your battle controls and Pokémon status on the lower screen. **Animal Crossing: City Folk** adds a live town map, touch controls for the Wii Remote pointer and interactive Pockets.
@@ -37,7 +43,12 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 
 ## Featured in
 
-- **YouTube** · [WULFF DEN’s dual-screen apps roundup (11:46)](https://www.youtube.com/watch?v=dAiuG2A-wkc&t=706s) · [EZ167’s dual-screen walkthrough (1:36)](https://www.youtube.com/watch?v=NQ822hS4EO0&t=96s)
+- [WULFF DEN’s dual-screen apps roundup (11:46)](https://www.youtube.com/watch?v=dAiuG2A-wkc&t=706s)
+- [EZ167’s dual-screen walkthrough (1:36)](https://www.youtube.com/watch?v=NQ822hS4EO0&t=96s)
+
+<details>
+<summary>More coverage and community links</summary>
+
 - **WiiDS videos** · [Introducing WiiDS on the AYN Thor](https://www.youtube.com/watch?v=kOvvHTPLPhI) · [Dual-screen gameplay Short](https://www.youtube.com/shorts/7g2Kr8G6dxM) · [WiiDS gameplay on TikTok](https://www.tiktok.com/@wiids712/video/7706984156399455518)
 - **TikTok · @jaydvers** · [Wii dual screen on the AYN Thor](https://www.tiktok.com/@jaydvers/video/7700225972964003073)
 - **TikTok · @thortok64** · [Wii Games with dual screen on the AYN Thor](https://www.tiktok.com/@thortok64/video/7700144531538201886)
@@ -45,9 +56,6 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 - **Instagram** · The Somber Gamer ([WiiDS showcase](https://www.instagram.com/thesombergamer/reel/DfsJ41AIkBn/) · [Retro Rewind](https://www.instagram.com/thesombergamer/reel/Df4wQ46xI1d/))
 - **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
 - **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
-
-<details>
-<summary>More community posts and project listings</summary>
 
 - **Development preview** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xa6yow/working_on_a_dual_screen_launcher_for_recomped/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xahosy/working_on_a_dual_screen_launcher_for_recomped/)
 - **WiiDS 1.0 launch** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xcodmi/update_wiids_v10_live_now/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xim33z/update_wiids_v10_live_now/)
@@ -62,7 +70,7 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 
 You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or newer for Galaxy**), and your own [compatible game dump](#exact-game-files-for-each-game). Leave room for the APK, your dump and the prepared game files.
 
-1. Download the **WiiDS 2.0 ARM64 APK** above and install it on the Thor. If you already use WiiDS, install over your current copy or use **Check for updates** in WiiDS Settings to keep your data.
+1. Download the [WiiDS 2.0 ARM64 APK](https://github.com/Maddex712/WiiDS/releases/download/v2.0.0/WiiDS-2.0-arm64.apk) and install it on the Thor. If you already use WiiDS, install over your current copy or use **Check for updates** in WiiDS Settings to keep your data.
 2. Copy your game dump to the Thor. Open **WiiDS Settings → Your games**, allow storage access if prompted, then use **Choose file** on the game's card or **Search again**. Keep WiiDS open until import finishes.
 3. **Galaxy only.** Use a clean USA Galaxy 1 ISO (`RMGE01`, revision 0) and select **Set up Galaxy**. After copying the ISO and installing the APK, leave at least **2.8 GB** free, or **7.6 GB** to include movies.
 4. Return to the Wii Home Menu, highlight a channel and press **A**. **B** goes back and **X** opens WiiDS Settings.
@@ -77,7 +85,7 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 - **Project+** uses the supported Brawl disc. In **Your games**, choose **Install Project+** for the official pack. Use **Other Project+ setup options** to import a Dolphin ZIP or `sd.raw` and `RSBE01.gct` selected separately.
 - **Pokémon XG: NeXt Gen** uses the supported Pokémon XD disc. In **Your games**, select **Choose XG 1.2.1 patch** and pick the UPS file from StarsMmd's download.
 
-[Galaxy setup](docs/release/GALAXY-SETUP.md) · [Per-game guide](docs/GAMES.md) · [Save Manager](docs/SAVE_MANAGER.md) · [WiiDS Discord](https://discord.gg/vTEKP8wpQm)
+[Galaxy setup](docs/release/GALAXY-SETUP.md) · [Per-game guide](docs/GAMES.md) · [Save Manager](docs/SAVE_MANAGER.md)
 
 ## Games
 
