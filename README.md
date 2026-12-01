@@ -35,7 +35,7 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 - **Retro Rewind** installs through **Retro Rewind updates** in WiiDS Settings after you import the supported Mario Kart Wii disc.
 - **Kaizo Mario Galaxy Rebalanced 2.1** uses the supported Galaxy disc. Select **Set up Rebalanced** in **Your games** and choose the creator's original 2.1 ZIP. The setup dialog links to the official download.
 - **Double Dash!! Plus** uses the supported Double Dash!! disc. In **Your games → Double Dash Plus**, select **Choose Plus 3.3 patch** and pick the [NTSC xdelta](https://retroachievements.org/forums/topic/27182).
-- **Project+** uses the supported Brawl disc. In **Your games**, choose **Install Project+** for the official pack. **Other Project+ setup options** accepts a Dolphin ZIP or `sd.raw` and `RSBE01.gct` selected separately.
+- **Project+** uses the supported Brawl disc. In **Your games**, choose **Install Project+** for the official pack. Use **Other Project+ setup options** to import a Dolphin ZIP or `sd.raw` and `RSBE01.gct` selected separately.
 - **Pokémon XG: NeXt Gen** uses the supported Pokémon XD disc. In **Your games**, select **Choose XG 1.2.1 patch** and pick the UPS file from StarsMmd's download.
 
 [Galaxy setup](docs/release/GALAXY-SETUP.md) · [Per-game guide](docs/GAMES.md) · [Save Manager](docs/SAVE_MANAGER.md) · [WiiDS Discord](https://discord.gg/vTEKP8wpQm)
@@ -50,7 +50,7 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 | **MSMBWii: Just a Little Adventure** | The same companion, with its own case and save |
 | **Super Mario Sunshine** | Enlarged area map and Mario marker, moving cloud backdrop, postcard, episode Shines and original-art counters; live title sky in menus |
 | **Super Mario Eclipse 1.1.0** | The same live-map companion, with Eclipse-specific area and menu handling |
-| **Super Mario Galaxy 1** | Live counters, Textured 3D planet view with a player marker, plus a flat map in the Gardens |
+| **Super Mario Galaxy 1** | Live counters, textured 3D planet view with a player marker, plus a flat map in the Gardens |
 | **Kaizo Mario Galaxy Rebalanced 2.1** | Galaxy companion generated from the modded data, with independent settings and saves |
 | **Mario Kart: Double Dash!!** | Course maps, live position, standings, and timers |
 | **Mario Kart: Double Dash!! Plus** | Maps for all five course sets, plus live race information |
