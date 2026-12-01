@@ -19,6 +19,25 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 - **Pokémon Colosseum** puts your battle controls and Pokémon status on the lower screen. **Animal Crossing: City Folk** adds a live town map, touch controls for the Wii Remote pointer and interactive Pockets.
 - **Project+** can install the official 3.2.1 pack after you import Brawl. **Screen setup** in WiiDS Settings lets you assign the top and bottom displays.
 
+## Featured in
+
+- **YouTube** · [Introducing WiiDS on the AYN Thor](https://www.youtube.com/watch?v=kOvvHTPLPhI) · [Dual-screen gameplay Short](https://www.youtube.com/shorts/7g2Kr8G6dxM)
+- **TikTok** · [Wii and GameCube games across both screens](https://www.tiktok.com/@wiids712/video/7706984156399455518)
+- **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
+- **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
+
+<details>
+<summary>More community posts and project listings</summary>
+
+- **Development preview** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xa6yow/working_on_a_dual_screen_launcher_for_recomped/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xahosy/working_on_a_dual_screen_launcher_for_recomped/)
+- **WiiDS 1.0 launch** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xcodmi/update_wiids_v10_live_now/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xim33z/update_wiids_v10_live_now/)
+- **WiiDS 1.1 launch** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xfi47c/wiids_11_is_out_new_mod_dolphin_save_imports/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xim3eq/wiids_11_is_out_new_mod_dolphin_save_imports/)
+- **Community testing** · [Super Mario Galaxy on a Retroid Pocket Duo Lite](https://www.reddit.com/r/SBCGaming/comments/1xi24wf/mario_galaxy_wiids_running_on_retroid_duo_lite/) · [Retroid Pocket Duo impressions](https://www.reddit.com/r/retroid/comments/1xxxeob/my_experience_with_the_retroid_pocket_duo_so_far/)
+- **Community discussion** · [Transferring Mario Kart Wii saves and Miis from Dolphin](https://www.reddit.com/r/AynThor/comments/1y6sb51/step_by_step_transfer_mkmkrr_and_miis_from/)
+- **Project listings** · [Games & Apps for AYN Thor](https://andreyvelsk.github.io/GAFT/project/wiids/) · unbaked’s [Mario Kart Wii](https://unbaked.games/games/mario-kart-wii/), [Super Mario Sunshine](https://unbaked.games/games/super-mario-sunshine/) and [Super Mario Galaxy](https://unbaked.games/games/super-mario-galaxy/) pages
+
+</details>
+
 ## Quick start
 
 You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or newer for Galaxy**), and your own [compatible game dump](#exact-game-files-for-each-game). Leave room for the APK, your dump and the prepared game files.
