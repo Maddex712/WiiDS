@@ -1,12 +1,10 @@
-<!-- WiiDS README rule. Lead the WiiDS GitHub README with the latest major public release and one or two genuine screenshots of what’s new. Keep the game screenshots and replace old main-menu screenshots with current ones. Summarize older additions in a short “Past update additions” bullet list near the bottom and link to the full release notes. Carry this rule into every WiiDS handoff. -->
-
 <p align="center">
   <img src="docs/images/wiids-logo-round.png" width="128" alt="WiiDS logo">
 </p>
 
 <h1 align="center">WiiDS</h1>
 
-<p align="center">Play supported Wii and GameCube games on the AYN Thor, with a companion on its lower screen.</p>
+<p align="center">Play Wii and GameCube games on the AYN Thor with maps, menus and touch controls on the second screen.</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/WiiDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/WiiDS?label=Stars&amp;logo=github" alt="Stars"></a>
@@ -35,11 +33,9 @@
 
 <p align="center"><em>Wii Home Menu in the light and charcoal themes.</em></p>
 
-The new **Wii Home Menu** gives each game and mod its own channel. The highlighted banner animates while its preview stays open on the lower screen. Choose the light or charcoal theme under **WiiDS Settings → Menu Theme**. The APK includes the channel art and new menu music by **Noctron**.
+Pick a game or mod on the **Wii Home Menu** to preview its channel on the lower screen. Choose a light or charcoal background in **WiiDS Settings → Menu Theme**. Under **Menu music**, choose a track by Noctron or import your own.
 
-- **Pokémon XD and Pokémon XG** have separate channels, settings and saves, with battle and party menus on the lower screen.
-- **Pokémon Colosseum** puts your battle controls and Pokémon status on the lower screen. **Animal Crossing: City Folk** adds a live town map, touch controls for the Wii Remote pointer and interactive Pockets.
-- **Project+** can install the official 3.2.1 pack after you import Brawl. **Screen setup** in WiiDS Settings lets you assign the top and bottom displays.
+In Pokémon Colosseum, choose moves and targets below while the battle stays in view above. In Animal Crossing: City Folk, use the touchscreen to find a neighbor on the town map or rearrange your Pockets.
 
 ## Featured in
 
@@ -57,9 +53,6 @@ The new **Wii Home Menu** gives each game and mod its own channel. The highlight
 - **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
 - **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
 
-- **Development preview** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xa6yow/working_on_a_dual_screen_launcher_for_recomped/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xahosy/working_on_a_dual_screen_launcher_for_recomped/)
-- **WiiDS 1.0 launch** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xcodmi/update_wiids_v10_live_now/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xim33z/update_wiids_v10_live_now/)
-- **WiiDS 1.1 launch** · [r/AynThor](https://www.reddit.com/r/AynThor/comments/1xfi47c/wiids_11_is_out_new_mod_dolphin_save_imports/) · [r/AndroidNativePorts](https://www.reddit.com/r/AndroidNativePorts/comments/1xim3eq/wiids_11_is_out_new_mod_dolphin_save_imports/)
 - **Community testing** · [Super Mario Galaxy on a Retroid Pocket Duo Lite](https://www.reddit.com/r/SBCGaming/comments/1xi24wf/mario_galaxy_wiids_running_on_retroid_duo_lite/) · [Retroid Pocket Duo impressions](https://www.reddit.com/r/retroid/comments/1xxxeob/my_experience_with_the_retroid_pocket_duo_so_far/)
 - **Community discussion** · [Transferring Mario Kart Wii saves and Miis from Dolphin](https://www.reddit.com/r/AynThor/comments/1y6sb51/step_by_step_transfer_mkmkrr_and_miis_from/)
 - **Project listings** · [Games & Apps for AYN Thor](https://andreyvelsk.github.io/GAFT/project/wiids/) · unbaked’s [Mario Kart Wii](https://unbaked.games/games/mario-kart-wii/), [Super Mario Sunshine](https://unbaked.games/games/super-mario-sunshine/) and [Super Mario Galaxy](https://unbaked.games/games/super-mario-galaxy/) pages
@@ -92,13 +85,13 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 | Game | The second screen |
 |---|---|
 | **Mario Kart Wii** | Independent overhead course map, racer portraits, standings, held items and timer |
-| **Retro Rewind** | The Mario Kart companion with a matching supported-course map cache |
+| **Retro Rewind** | Overhead maps for supported courses, standings, items and timer |
 | **New Super Mario Bros. Wii** | Course progress, Star Coin tray, score, stored-item box and world route with NSMB2-style world bubbles |
 | **MSMBWii: Just a Little Adventure** | The same companion, with its own case and save |
-| **Super Mario Sunshine** | Enlarged area map and Mario marker, moving cloud backdrop, postcard, episode Shines and original-art counters; live title sky in menus |
-| **Super Mario Eclipse 1.1.0** | The same live-map companion, with Eclipse-specific area and menu handling |
+| **Super Mario Sunshine** | Area map with Mario’s position, postcard, episode Shines and counters |
+| **Super Mario Eclipse 1.1.0** | Live area map, postcards and counters for Eclipse |
 | **Super Mario Galaxy 1** | Live counters, textured 3D planet view with a player marker, plus a flat map in the Gardens |
-| **Kaizo Mario Galaxy Rebalanced 2.1** | Galaxy companion generated from the modded data, with independent settings and saves |
+| **Kaizo Mario Galaxy Rebalanced 2.1** | Map and planet views for the mod, with separate settings and saves |
 | **Mario Kart: Double Dash!!** | Course maps, live position, standings, and timers |
 | **Mario Kart: Double Dash!! Plus** | Maps for all five course sets, plus live race information |
 | **Super Smash Bros. Brawl** | Match information and Battle Records |
@@ -109,8 +102,6 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 | **Animal Crossing: City Folk** | Wii Remote trackpad, labeled town map and interactive Pockets |
 
 ## Game screenshots
-
-AYN Thor captures with the upper display above the lower display. Captions identify the capture build where available.
 
 ### Mario Kart Wii and Retro Rewind
 
@@ -126,80 +117,71 @@ AYN Thor captures with the upper display above the lower display. Captions ident
 
 ### New Super Mario Bros. Wii
 
-WiiDS 0.9.0-beta.3 captures of **Original New Super Mario Bros. Wii**. The World 1-1 companion
-shows lives, goal-flag progress, the Star Coin tray, score and reserve box; coins and time remain above.
-The world-map companion shows Mario on the actual route with linked NSMB2-style world bubbles below.
+Check Star Coins and your reserve item below while you run. On the world map, follow Mario’s route and switch worlds.
 
 <p align="center">
-  <img src="docs/images/nsmb-beta3-course.png" width="420" alt="Original New Super Mario Bros. Wii in WiiDS 0.9.0-beta.3: real World 1-1 gameplay above; five lives, goal-flag progress, three empty Star Coin slots, score and an empty reserve box below">
-  <img src="docs/images/nsmb-beta3-world-map.png" width="420" alt="Original New Super Mario Bros. Wii in WiiDS 0.9.0-beta.3: World 1 map above; the live route with Mario marker, linked world bubbles and five lives below">
+  <img src="docs/images/nsmb-beta3-course.png" width="420" alt="World 1-1 with lives, Star Coins and a reserve item below">
+  <img src="docs/images/nsmb-beta3-world-map.png" width="420" alt="Mario on the World 1 route with the world selector below">
 </p>
 
 <p align="center">
-  <img src="docs/images/nsmb-dev-controller.png" width="560" alt="October 22 development build: NSMB Controller tab with Thor button labels">
+  <img src="docs/images/nsmb-dev-controller.png" width="560" alt="Controller settings with AYN Thor button labels">
 </p>
 
 ### Super Mario Sunshine
 
-**Original Super Mario Sunshine in WiiDS 0.9.0-beta.5:** the larger Airstrip overview fills the
-lower map panel, with Mario's marker, postcard and original-art counters over moving clouds.
-The title capture shows the game's sky and birds on both displays.
+The Airstrip map follows Mario. On the title screen, the sky stretches across both displays.
 
 <p align="center">
-  <img src="docs/images/sunshine-beta5-airstrip.png" width="420" alt="Original Super Mario Sunshine in WiiDS 0.9.0-beta.5: Delfino Airstrip gameplay with the complete MARIO label above; larger overhead main-island map and Mario marker, postcard and original-art counters below">
-  <img src="docs/images/sunshine-beta5-title-sky.png" width="420" alt="Original Super Mario Sunshine in WiiDS 0.9.0-beta.5: actual title sky and birds on the upper display, with the live sky companion on the lower display">
+  <img src="docs/images/sunshine-beta5-airstrip.png" width="420" alt="Delfino Airstrip above a map with Mario’s position and Shine counters">
+  <img src="docs/images/sunshine-beta5-title-sky.png" width="420" alt="Sky and birds across both screens on the Sunshine title screen">
 </p>
 
-The file-selection capture is from **WiiDS 0.9.0-beta.3**.
-
 <p align="center">
-  <img src="docs/images/sunshine-beta3-file-select.png" width="420" alt="Original Super Mario Sunshine in WiiDS 0.9.0-beta.3: file selection above; Sunshine logo, live sky and Welcome to Isle Delfino companion below">
+  <img src="docs/images/sunshine-beta3-file-select.png" width="420" alt="Sunshine file selection with the welcome screen below">
 </p>
 
 ### Super Mario Eclipse 1.1.0
 
-In **WiiDS 0.9.0-beta.3**, Mario speaks to the tutorial trainer above while the lower screen shows the purple area map, arrival photo and counters.
+Check the area map and arrival photo without closing the conversation.
 
 <p align="center">
-  <img src="docs/images/eclipse-beta3-tutorial.png" width="420" alt="Super Mario Eclipse 1.1.0 in WiiDS 0.9.0-beta.3: Mario speaking with the tutorial trainer above; the purple collision-floor area map, arrival photo and original-art counters below">
+  <img src="docs/images/eclipse-beta3-tutorial.png" width="420" alt="Mario talking to the Eclipse trainer with the area map below">
 </p>
 
 ### Super Mario Galaxy
 
-**Gameplay on the upper screen, a 3D world or planet view on the lower screen.**
-The Gateway pair below was captured on October 25 in the integrated, clean **1.1-dev28** build on the Thor.
-
-**Gateway Galaxy:** the game above, with the textured planet and player marker below.
+Find Luigi on the 3D planet below as you explore Gateway Galaxy.
 
 <p align="center">
-  <img src="docs/images/galaxy-1.1-dev28-gateway-upper.png" width="640" alt="Super Mario Galaxy in WiiDS 1.1-dev28: Luigi in Gateway Galaxy on the Thor upper screen">
+  <img src="docs/images/galaxy-1.1-dev28-gateway-upper.png" width="640" alt="Luigi in Gateway Galaxy on the upper screen">
   <br>
   <img src="docs/images/galaxy-1.1-dev28-gateway-lower.png" width="414" alt="Super Mario Galaxy lower screen: textured 3D Gateway Galaxy planet with Luigi's position marker">
 </p>
 
-**Earlier Castle Gardens overview:** October 22 development capture before the one-APK integration.
+Castle Gardens during the Star Festival.
 
 <p align="center">
-  <img src="docs/images/galaxy-dev-gardens-upper.png" width="640" alt="Super Mario Galaxy upper screen: Mario at the Star Festival in Castle Gardens, earlier October 22 Thor development build">
+  <img src="docs/images/galaxy-dev-gardens-upper.png" width="640" alt="Mario at the Star Festival in Castle Gardens">
   <br>
   <img src="docs/images/galaxy-dev-gardens-world.png" width="414" alt="Super Mario Galaxy lower screen: 3D Castle Gardens world overview and Mario's position marker">
 </p>
 
 ### Kaizo Mario Galaxy Rebalanced
 
-Castle Gardens during the opening attack, captured in **1.1-dev28**.
+Follow Mario on the Gardens map during the opening attack.
 
 <p align="center">
-  <img src="docs/images/wiids-1.1-galaxy-attack-colors.png" width="640" alt="WiiDS 1.1-dev28 Kaizo Castle Gardens attack: colored Toads and Mario above, the matching live Gardens map below">
+  <img src="docs/images/wiids-1.1-galaxy-attack-colors.png" width="640" alt="Castle Gardens under attack with the Gardens map below">
 </p>
 
 ### Super Mario Galaxy settings
 
-The Trackpad and Picture settings are from **1.1-dev19** and **1.1-dev17**.
+Choose how to control the Star Pointer and adjust the picture under **Controls** and **Picture**.
 
 <p align="center">
-  <img src="docs/images/wiids-1.1-trackpad-controls.png" width="420" alt="WiiDS 1.1-dev19 Galaxy Controls: lower-screen Trackpad and native camera guidance above, Settings pause companion below">
-  <img src="docs/images/wiids-1.1-galaxy-picture.png" width="420" alt="WiiDS 1.1-dev17 Galaxy Picture settings: Original, Smooth and Smooth plus glow choices above, Settings pause companion below">
+  <img src="docs/images/wiids-1.1-trackpad-controls.png" width="420" alt="Trackpad and camera settings for Super Mario Galaxy">
+  <img src="docs/images/wiids-1.1-galaxy-picture.png" width="420" alt="Picture settings with Original, Smooth and Smooth plus glow options">
 </p>
 
 ## What you'll need
@@ -229,8 +211,7 @@ Use your own game discs, dumped from the exact region and revision listed below.
 
 For Eclipse, import the supported Sunshine disc and choose the official **1.1.0 xdelta** through **Your games → Choose Eclipse patch**. WiiDS verifies the source, patch, and result and keeps Eclipse's image, settings, and saves separate. The exact supported prepatched `GMSE04` image can also be imported.
 
-**Not supported (yet):** the USA Mario Kart Wii disc (`RMCE01`), other regions, NSMB Wii revisions 0 and 2,
-and PAL or Japanese Super Mario Sunshine.
+Use the exact revisions above. The USA Mario Kart Wii disc, NSMB Wii revisions 0 and 2, and PAL or Japanese Sunshine discs are incompatible.
 
 **Supported disc-image formats:** for Galaxy, use the clean ISO described in the Quick start.
 The table below covers the other games; see [Galaxy setup](docs/release/GALAXY-SETUP.md) for its alternatives.
@@ -250,19 +231,9 @@ Grant storage access and use **Search again** in **Your games** so WiiDS finds a
 **How to check your disc:** in Dolphin, the game list shows the Game ID. Right-click the game, choose
 **Properties → Info**, and look at **Revision**.
 
-## Past update additions
-
-- **1.2.5** added player-save import, driver renaming, Mii repair and Retro Rewind rating import. [1.2.5 notes](https://github.com/Maddex712/WiiDS/releases/tag/v1.2.5)
-- **1.2.3** added a lower-screen map toggle and Mii portraits for Retro Rewind. [1.2.3 notes](https://github.com/Maddex712/WiiDS/releases/tag/v1.2.3)
-- **1.2** added Double Dash!!, Double Dash!! Plus, Brawl, Project+, the Texture Pack Store and game offloading. [1.2 notes](https://github.com/Maddex712/WiiDS/releases/tag/v1.2.0)
-- **1.1–1.1.1** added Kaizo Mario Galaxy Rebalanced, the Save Manager, game shortcuts, in-app updates, RetroAchievements browsing, rumble and optional frame generation. [1.1 notes](https://github.com/Maddex712/WiiDS/releases/tag/v1.1.0) · [1.1.1 notes](https://github.com/Maddex712/WiiDS/releases/tag/v1.1.1)
-- **1.0** brought Super Mario Galaxy into the main WiiDS APK. [1.0 notes](docs/release/V1.0.md)
-
-[Full release history](https://github.com/Maddex712/WiiDS/releases)
-
 ## Source and build information
 
-The [WiiDS 2.0 release](https://github.com/Maddex712/WiiDS/releases/tag/v2.0.0) includes the signed APK, checksums and **WiiDS-2.0-source.zip** with build instructions. The source is also in [source/](source/). See the [source manifest](source/SOURCE-MANIFEST.json) and [release inventory](docs/releases/2.0-inventory.json).
+[Source code](source/) · [Build instructions and source archive](https://github.com/Maddex712/WiiDS/releases/tag/v2.0.0) · [Source manifest](source/SOURCE-MANIFEST.json)
 
 ## Credits
 
@@ -278,14 +249,12 @@ WiiDS stands on the work of these projects and people:
 - **Kaizo Mario Galaxy / Rebalanced creators**: the Rebalanced 2.1 mod; its original credit files are retained during setup
 - **MSMBWii: Just a Little Adventure** (MidiGuyDP and Fredo), using **Another Super Mario Bros. Wii** code (Skawo, Treeki)
 - **Super Mario Eclipse** (Eclipse Team / JoshuaMKW), **BetterSunshineEngine**, **BetterSunshineMoveset** and **SunshineHeaderInterface**
-- **Some-Crappy-Edits**: Eclipse fan disc design; the selected Eclipse cover was supplied by the owner and its creator is unverified
+- **Some-Crappy-Edits**: Eclipse fan disc design; the Eclipse cover artist is unknown
 - **GameTDB and its cover contributors**: the retail and community full-cover images used for printed
   case spines. The [game guide lists the source pages](docs/GAMES.md#case-artwork); MSMBWii is a custom adaptation.
 - **Nintendo**: original game artwork, fonts/UI and the supplied Wii Menu recording; approved generated disc/app-logo artwork is identified in the component notices
 - **Noctron**: WiiDS 2.0 library and Settings music
 - **Dolphin**, **SDL**, **aurora** and the other open-source libraries each project credits
-
-The Mario Kart Wii work also lives in its own repository: [Maddex712/mkwii-thor](https://github.com/Maddex712/mkwii-thor).
 
 ## Legal
 

@@ -1,6 +1,8 @@
-# WiiDS 1.1 save manager
+# WiiDS Save Manager
 
-Open **Options > Save manager**, choose a game, and use:
+This guide covers the original eight save profiles in WiiDS 1.1. For other games, select the game in **Save Manager** to see available actions.
+
+Open **WiiDS Settings → Save Manager**, choose a game, and use:
 
 - **Back up now** to create a dated, verified backup inside WiiDS.
 - **Export a backup** to copy a selected backup through Android's file picker.
@@ -42,7 +44,7 @@ Galaxy's game assets nor its touch settings are included.
 Achievements, RA credentials, motion/controller settings, Mii database, NSMB
 reserve-item sidecars, and game images stay outside these archives. Restore does
 not reset or merge them. Custom NAND locations and extra NSMB `Saves/<key>`
-profiles are not supported in 1.1 rather than selecting an uncertain save.
+profiles are outside the scope of this guide.
 Original and mod backups are not interchangeable.
 
 ## Importing from Dolphin
@@ -95,14 +97,6 @@ Protocol references: Dolphin's [Wii save implementation](https://github.com/dolp
 [Wii save structures](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/WiiSaveStructs.h),
 and [GameCube card structures](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/GCMemcard/GCMemcard.h).
 Galaxy conversion follows the port's existing `DolphinSaveConverter` and game
-serializers. No game data or owner saves are bundled with the importer.
+serializers. 
 
-## Verification and limits
-
-The production NSMB backup/export/same-save restore and Android file-picker
-Dolphin import were checked on the Thor. Galaxy and Mario Kart backups were
-also exercised. Adapter validation covers all eight destinations using actual
-production code on both the host and isolated Android storage. Galaxy conversion
-matches the native converter byte-for-byte on ARM64. These checks do not establish
-that every third-party save loads successfully in every live game. Export a copy
-of your backup before replacing progress.
+**Before restoring progress**, export a copy of your current save to a separate location.
