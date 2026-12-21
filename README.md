@@ -37,6 +37,8 @@ Pick a game or mod on the **Wii Home Menu** to preview its channel on the lower 
 
 In Pokémon Colosseum, choose moves and targets below while the battle stays in view above. In Animal Crossing: City Folk, use the touchscreen to find a neighbor on the town map or rearrange your Pockets.
 
+[Preview downloads](https://github.com/Maddex712/WiiDS/releases) include additional games such as Resident Evil 4 Wii Edition. Back up your saves first. The previews share the same app and save data as WiiDS 2.0.
+
 ## Featured in
 
 - [WULFF DEN’s dual-screen apps roundup (11:46)](https://www.youtube.com/watch?v=dAiuG2A-wkc&t=706s)
@@ -53,7 +55,7 @@ In Pokémon Colosseum, choose moves and targets below while the battle stays in 
 - **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
 - **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
 
-- **Community testing** · [Super Mario Galaxy on a Retroid Pocket Duo Lite](https://www.reddit.com/r/SBCGaming/comments/1xi24wf/mario_galaxy_wiids_running_on_retroid_duo_lite/) · [Retroid Pocket Duo impressions](https://www.reddit.com/r/retroid/comments/1xxxeob/my_experience_with_the_retroid_pocket_duo_so_far/)
+- **Retroid Pocket Duo** · [Super Mario Galaxy on a Retroid Pocket Duo Lite](https://www.reddit.com/r/SBCGaming/comments/1xi24wf/mario_galaxy_wiids_running_on_retroid_duo_lite/) · [Retroid Pocket Duo impressions](https://www.reddit.com/r/retroid/comments/1xxxeob/my_experience_with_the_retroid_pocket_duo_so_far/)
 - **Community discussion** · [Transferring Mario Kart Wii saves and Miis from Dolphin](https://www.reddit.com/r/AynThor/comments/1y6sb51/step_by_step_transfer_mkmkrr_and_miis_from/)
 - **Project listings** · [Games & Apps for AYN Thor](https://andreyvelsk.github.io/GAFT/project/wiids/) · unbaked’s [Mario Kart Wii](https://unbaked.games/games/mario-kart-wii/), [Super Mario Sunshine](https://unbaked.games/games/super-mario-sunshine/) and [Super Mario Galaxy](https://unbaked.games/games/super-mario-galaxy/) pages
 

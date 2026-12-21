@@ -113,7 +113,7 @@ Rebalanced starts with its own progress. It does not automatically import your G
 
 ## Shared tools
 
-- [Save manager](SAVE_MANAGER.md): dated WiiDS backups, export/restore and supported Dolphin in-game save imports for all eight profiles.
+- [Save manager](SAVE_MANAGER.md): dated WiiDS backups, export/restore and supported Dolphin in-game save imports.
 - [Game shortcuts](FRONTEND_LAUNCHING.md): individual pinned shortcuts for Cocoon and compatible Android launchers.
 - RetroAchievements browser: available game/mod sets and subsets, badge art and optional existing account progress. It does not submit new gameplay unlocks.
 - Galaxy **Controls > Lower screen** selects Trackpad or Planet. Trackpad moves the Star Pointer relatively; lifting your finger keeps the cursor in place. Planet retains orbit/zoom controls.
@@ -121,10 +121,10 @@ Rebalanced starts with its own progress. It does not automatically import your G
 
 ## Controller remapping
 
-WiiDS Options > Controller buttons explains each game's remapping page. Galaxy:
-Back > Controls > Buttons. NSMB/MSMBWii: Settings > Controller. Sunshine/Eclipse:
-their existing controller config, now reachable from WiiDS. Mario Kart/Retro Rewind:
-Back > Controller; their prebuilt page still uses Xbox position labels.
+- **Galaxy** · Back → Controls → Buttons
+- **NSMB Wii and MSMBWii** · Settings → Controller
+- **Sunshine and Eclipse** · Open the game’s controller settings from WiiDS.
+- **Mario Kart Wii and Retro Rewind** · Back → Controller. Button labels follow the Xbox layout.
 
 ## Pokémon XD: Gale of Darkness
 

@@ -1,6 +1,6 @@
 # WiiDS 1.26.1 Prerelease — easier Project+ imports
 
-Project+ setup now uses Android's file picker. Choose your Project+ Dolphin ZIP, or select the extracted `sd.raw` and `RSBE01.gct` files. WiiDS copies them into its separate Project+ profile and enables its case; you no longer need to create folders or manually copy files into `Android/data`.
+Use Android’s file picker to select your Project+ Dolphin ZIP or the extracted `sd.raw` and `RSBE01.gct` files. WiiDS keeps these files in a separate Project+ profile.
 
 ## Install and set up Project+
 

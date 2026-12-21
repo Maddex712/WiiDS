@@ -38,8 +38,6 @@ screen**. Right-stick Camera mode uses the game's permitted horizontal turns;
 camera elevation stays under game control.
 
 **Display > Picture** offers Original, neutral Smooth and optional Smooth + glow.
-Smooth no longer forces bloom or a color boost. The opening-attack palette and
-town color transition are corrected; the scene's intended warm rim lighting remains.
 
 For save backups, restore and supported Dolphin imports, use the shared
 [Save manager](../SAVE_MANAGER.md). Choose Galaxy or Kaizo explicitly.
