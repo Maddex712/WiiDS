@@ -1,3 +1,5 @@
+<h1 align="center">V2.1 SOON</h1>
+
 <p align="center">
   <img src="docs/images/wiids-logo-round.png" width="128" alt="WiiDS logo">
 </p>
