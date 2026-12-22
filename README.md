@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/Maddex712/WiiDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/WiiDS?label=Stars&amp;logo=github" alt="Stars"></a>
   <a href="https://github.com/Maddex712/WiiDS/releases"><img src="https://img.shields.io/github/downloads/Maddex712/WiiDS/total?label=Downloads&amp;color=brightgreen" alt="Downloads"></a>
-  <a href="https://github.com/Maddex712/WiiDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/WiiDS?label=Release" alt="Latest release"></a>
+  <a href="https://github.com/Maddex712/WiiDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/WiiDS?label=Release" alt="Latest release"></a>&nbsp;<a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-v2.1.0-orange" alt="Prerelease v2.1.0"></a>
 </p>
 
 <p align="center">
