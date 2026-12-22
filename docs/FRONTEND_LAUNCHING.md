@@ -1,11 +1,11 @@
-# Game shortcuts and frontend launching in WiiDS 1.1
+# Game shortcuts and frontend launching in WiiDS
 
 Import and finish setting up each game in WiiDS first. A shortcut opens its existing
 game/profile; it does not import or patch the game automatically.
 
 ## Add a shortcut to Cocoon or your home screen
 
-1. In WiiDS, open **Options > Game shortcuts**.
+1. In WiiDS, open **WiiDS Settings → Game shortcuts**.
 2. Choose the game or mod, then **Add shortcut**.
 3. Accept the pin request in your launcher and choose its placement.
 
@@ -13,10 +13,7 @@ Make Cocoon your default Android launcher before adding a Cocoon shortcut. Other
 launchers can accept Android pinned shortcuts too. If yours does not support
 them, WiiDS explains the requirement without changing your default launcher.
 
-Each shortcut uses the game's name and disc art where available. Retro Rewind,
-MSMBWii, Eclipse and Kaizo shortcuts explicitly select their mod profiles.
-All eight standard game/mod profiles are available. No extra APK or copied ROM
-is needed for a pin.
+Each shortcut opens the game or mod profile you select. Choose from the profiles shown in **Game shortcuts**.
 
 ## Resuming and switching games
 
@@ -25,14 +22,7 @@ WiiDS refuses to switch into a different game while another embedded native game
 is running. Return normally to the WiiDS library before starting another game.
 If the retained task is unavailable, use Recents or return to the library.
 
-Exiting a game returns to the WiiDS library. Automatic return directly to Cocoon
-is not implemented. Android Back from the library can return to the previous
-frontend.
-
-Pinned Retro Rewind and NSMB launches were checked in Cocoon 3.07 on the Thor.
-The existing native Mario Kart/Retro Rewind activities were also checked for
-retention through Home/shortcut return. This does not cover every launcher or
-every game stage.
+Exiting a game returns to the WiiDS library. To leave both the game and WiiDS, use **Close game and WiiDS** in the pause menu when available.
 
 ## Explicit launch interface
 
@@ -40,7 +30,7 @@ Frontend authors can target component
 <code>io.github.maddex712.wiids/com.driftdroid.android.FrontendLaunchActivity</code>.
 
 Use action <code>io.github.maddex712.wiids.action.PLAY</code> with a string extra
-named <code>game</code>. Supported values are <code>mkw</code>,
+named <code>game</code>. Example values are <code>mkw</code>,
 <code>retro-rewind</code>, <code>nsmbw</code>, <code>msmbwii</code>,
 <code>sunshine</code>, <code>eclipse</code>, <code>galaxy</code> and <code>kaizo</code>.
 
