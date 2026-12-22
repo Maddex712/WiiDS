@@ -4,8 +4,8 @@ Use an ARM64 AYN Thor with both displays, Vulkan and Android 12L or newer. WiiDS
 
 ## Fresh setup
 
-1. Install the [WiiDS ARM64 APK](../../README.md#quick-start). Update in place to keep your saves. In 2.1, choose **Get engine → Download** on Galaxy’s game card if prompted.
-2. Copy a clean **USA RMGE01 revision 0 ISO** to the device. The 2.1 importer also accepts the **European RMGP01 revision 0** disc for the base game. Use the USA disc for Rebalanced. NKit and patched discs cannot be used for setup.
+1. Install the [WiiDS ARM64 APK](../../README.md#quick-start). Update in place to keep your saves. In WiiDS 2.1, choose **Get engine → Download** on Galaxy’s card if prompted.
+2. Copy a clean **USA RMGE01 revision 0 ISO** to the device. NKit and patched discs cannot be used for setup.
 3. Open **WiiDS Settings → Your games → Super Mario Galaxy**, select the ISO and choose **Set up Galaxy**. Allow storage access and keep setup open until it finishes.
 4. Keep WiiDS open while it prepares the game and maps. This can take several minutes. After copying the disc, allow **7.6 GB** of free space with movies or **2.8 GB** without them. RVZ requires the full space. Use a clean ISO for the low-space option.
 5. Launch Galaxy from the Wii Home Menu. Press **Back** for Quick Save, Controls or Return to WiiDS.

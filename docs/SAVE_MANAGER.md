@@ -1,5 +1,7 @@
 # WiiDS Save Manager
 
+Select a game in **Save Manager** to see the supported backup, restore and import actions.
+
 Open **WiiDS Settings → Save Manager**, choose a game, and use:
 
 - **Back up now** to create a dated, verified backup inside WiiDS.
@@ -9,13 +11,50 @@ Open **WiiDS Settings → Save Manager**, choose a game, and use:
 - **Import a Dolphin save** to select an in-game save through Android's file picker,
   without root. Choose the destination game first; originals and mods stay separate.
 
-Close the running game and any importer before managing saves. If Mario Kart Wii or Retro Rewind is still running in the background, close and reopen WiiDS first. Export a copy to another location before uninstalling WiiDS or switching devices.
+Close the game and any importer before managing saves. Mario Kart's runtime
+survives in the library process, so restart WiiDS after playing Mario Kart or
+Retro Rewind before opening these tools. Local backups are private app data;
+export copies to keep them if WiiDS is uninstalled.
 
-WiiDS creates a backup of your current progress before a restore or import. Use the same game, mod and edition that the backup came from.
+Restoring checks the ZIP format, explicit game/mod ID, file inventory, sizes and
+SHA-256 hashes before changing saves. It creates a dated **before restore**
+backup, stages the replacement, and journals the directory swaps. An interrupted
+restore blocks game launching until Save manager recovers it. Recovery rolls back
+an uncommitted transaction; after commit it finishes cleanup. Automated recovery
+tests cover process-interruption layouts, not sudden power failure or hardware
+storage errors.
+
+## Save locations covered
+
+| Game | Saved data |
+| --- | --- |
+| Mario Kart Wii | PAL title data under `WiiCompiled/NAND/title/00010004/524d4350/data` |
+| Retro Rewind | `WiiCompiled/riivolution/save/RetroWFC/RMCP`, the `RetroWFC2/RMCP` alternate, and `NAND/shared2/Pulsar/RetroRewind6` mod settings |
+| NSMB Wii | `nsmbw/NAND/title/00010000/534d4e45/data` |
+| MSMBWii | Its separate `msmbwii/NAND/title/00010000/534d4e45/data` |
+| Sunshine | `sms/saves/card-a` |
+| Eclipse | Its separate `eclipse/saves/card-a` |
+| Galaxy | Internal `galaxy/nand/title`, internal slot/quick-save NAND title folders, and external `galaxy/GalaxyData/saves` |
+| Kaizo Galaxy | The equivalent folders under its separate `galaxy-kaizo` profile |
+
+Galaxy mirrors and internal slot copies travel together. This avoids restoring
+only a mirror while leaving a different authoritative NAND save behind. Neither
+Galaxy's game assets nor its touch settings are included.
+
+Achievements, RA credentials, motion/controller settings, Mii database, NSMB
+reserve-item sidecars, and game images stay outside these archives. Restore does
+not reset or merge them. Custom NAND locations and extra NSMB `Saves/<key>`
+profiles are outside the scope of this guide.
+Original and mod backups are not interchangeable.
 
 ## Importing from Dolphin
 
-In Dolphin, export the Wii game save as `data.bin`. For GameCube games, use Dolphin's Memory Card Manager to export the individual save as `.gci`. In WiiDS, select the destination game first, choose **Import a Dolphin save**, then pick the exported file. The game card shows which formats it accepts.
+Choose **Import a Dolphin save**, read the selected game's format guidance, and
+select the file. WiiDS checks the save before displaying a confirmation. **Back up
+and import** creates a dated, verified **before import** archive and uses the same
+staging, atomic replacement, journal and recovery mechanism as WiiDS restore.
+Canceling the confirmation changes no saves. The selected file is never moved or
+modified. Export the local before-import backup if you want to keep it outside WiiDS.
 
 | Destination | Accepted import |
 | --- | --- |
@@ -29,4 +68,36 @@ In Dolphin, export the Wii game save as `data.bin`. For GameCube games, use Dolp
 | Kaizo Galaxy | The same containers, selected explicitly for Kaizo's separate profile |
 | Resident Evil 4 Wii Edition | Wii `data.bin` exported from Dolphin for the matching USA or European edition |
 
-For Resident Evil 4, select the matching edition before importing. For Retro Rewind, open **Player profiles** after importing the license to bring over a matching Mii or local ratings from the same Dolphin profile. Full memory-card images, complete NANDs and emulator save states cannot be imported.
+For Wii games, use Dolphin's save export or copy the raw file from its save
+folder to a document location such as Downloads. For GameCube games, use Dolphin's
+Memory Card Manager to export the individual game save as GCI. A full memory-card
+image, complete NAND, general ZIP archive, GCS/SAV wrapper, emulator save state or
+unsupported game/region is refused. Input is limited to 8 MiB.
+
+Import replaces **all in-game slots/licenses contained in the selected save**.
+It merges only the recognized game payload into the current profile; unrelated
+save files, card entries, WiiDS backup archives and settings remain. Galaxy's
+authoritative NAND copies and external main mirror receive the same converted
+bytes. Its separately saved slot/quick snapshots remain available with their
+previous progress; loading one later intentionally restores that older snapshot.
+GameCube payload bytes retain their retail byte order while GCI metadata is
+translated to the native card format and its index is updated without moving
+other entries. Card capacity is checked before replacement.
+
+Raw Wii saves and their standard title IDs cannot prove whether progress came
+from an original or its mod. The confirmation explicitly asks the user to choose
+the matching destination; WiiDS does not claim to authenticate mod compatibility.
+GCI game/maker identity is checked, so Sunshine and Eclipse are not relabeled.
+Supported Wii exports are decrypted and checked for header MD5, title, sizes,
+duplicate/unexpected files and bounds. Game checksums are validated (MKW CRC,
+NSMB header and six record CRCs, Galaxy checksum and chunk layout; GameCube checks
+the option sector and at least one valid copy per slot). Console ECC certificate
+authenticity and every embedded ghost/Mii's semantic validity are not asserted.
+
+Protocol references: Dolphin's [Wii save implementation](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/WiiSave.cpp),
+[Wii save structures](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/WiiSaveStructs.h),
+and [GameCube card structures](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/GCMemcard/GCMemcard.h).
+Galaxy conversion follows the port's existing `DolphinSaveConverter` and game
+serializers. 
+
+**Before restoring progress**, export a copy of your current save to a separate location.
