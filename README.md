@@ -134,12 +134,12 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 Check Star Coins and your reserve item below while you run. On the world map, follow Mario’s route and switch worlds.
 
 <p align="center">
-  <img src="docs/images/nsmb-beta3-course.png" width="420" alt="World 1-1 with lives, Star Coins and a reserve item below">
-  <img src="docs/images/nsmb-beta3-world-map.png" width="420" alt="Mario on the World 1 route with the world selector below">
+  <img src="docs/images/wiids-2.1-nsmb-course.png" width="420" alt="World 1-1 with Mario’s emblem, green 1-Up lives counter, Star Coins and reserve item slot below">
+  <img src="docs/images/wiids-2.1-nsmb-world-map.png" width="420" alt="World 1 with an illustrated lower-screen route map, Mario’s emblem at the level node and portrait pin at the current world">
 </p>
 
 <p align="center">
-  <img src="docs/images/nsmb-dev-controller.png" width="560" alt="Controller settings with AYN Thor button labels">
+  <img src="docs/images/wiids-2.1-nsmb-pause.png" width="560" alt="New Super Mario Bros. Wii with the six-button WiiDS pause menu open on the lower screen">
 </p>
 
 ### Super Mario Sunshine
