@@ -104,6 +104,19 @@ You need an **AYN Thor with both screens**, Android **11 or newer** (**12L or ne
 | **Pokémon XG: NeXt Gen** | XD's companion with XG move types and effectiveness |
 | **Pokémon Colosseum** | Area map, player battle status, commands, moves, targets, and supported party and item prompts |
 | **Animal Crossing: City Folk** | Wii Remote trackpad, labeled town map and interactive Pockets |
+| **Resident Evil 4 Wii Edition** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Touch inventory, equipment, map and journal |
+| **The Legend of Zelda: The Wind Waker** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Sea Chart and dungeon maps, items and quest pages |
+| **Pikmin** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Live radar with ship parts, day, clock and health |
+| **Pikmin 2** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Squad and stray Pikmin tracker for both captains |
+| **Super Mario Galaxy 2** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Live planet and area maps, counters and mission stars |
+| **Super Paper Mario** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Touch controls for switching characters and Pixls |
+| **Newer Super Mario Bros. Wii** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Course progress and world map with separate saves |
+| **Super Mario Sunburn** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Live area map, arrival postcard and counters |
+| **Super Smash Bros. REX** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Fighter portraits, damage and stocks |
+| **Pokémon XD Director's Cut** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Battle commands, move types and remaining PP |
+| **Pokémon Grand Colosseum** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Party health and move selection |
+| **Neo Mario Galaxy** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Live planet map with Mario's position |
+| **Animal Crossing: City Folk Deluxe** <a href="https://github.com/Maddex712/WiiDS/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Prerelease-orange" alt="Prerelease"></a> | Town map, Pockets and Wii Remote trackpad |
 
 ## Game screenshots
 
