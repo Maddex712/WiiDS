@@ -53,7 +53,7 @@ In Pokémon Colosseum, choose moves and targets below while the battle stays in 
 - **TikTok · The Somber Gamer** · [WiiDS showcase](https://www.tiktok.com/@thesombergamer/video/7707710287230553374) · [Retro Rewind](https://www.tiktok.com/@thesombergamer/video/7709528564244172062)
 - **Instagram** · The Somber Gamer ([WiiDS showcase](https://www.instagram.com/thesombergamer/reel/DfsJ41AIkBn/) · [Retro Rewind](https://www.instagram.com/thesombergamer/reel/Df4wQ46xI1d/))
 - **Articles** · [Bunk Games’ WiiDS setup guide](https://www.bunk.games/articles/wiids-dual-screen-wii-gamecube-setup/) · [yoshitendo’s dual-screen apps and games roundup (Japanese)](https://yoshives.com/dual-screen-android-apps-games-guide/)
-- **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/)
+- **Reddit** · [r/AynThor’s dual-screen games megathread](https://www.reddit.com/r/AynThor/comments/1y9s4ui/megathread_list_of_ayn_thor_games_that_use_the/) · [Community recommendations for WiiDS touch-pointer support](https://www.reddit.com/r/AynThor/comments/1ywisfc/are_we_any_closer_to_this_being_a_thing/)
 
 - **Retroid Pocket Duo** · [Super Mario Galaxy on a Retroid Pocket Duo Lite](https://www.reddit.com/r/SBCGaming/comments/1xi24wf/mario_galaxy_wiids_running_on_retroid_duo_lite/) · [Retroid Pocket Duo impressions](https://www.reddit.com/r/retroid/comments/1xxxeob/my_experience_with_the_retroid_pocket_duo_so_far/)
 - **Community discussion** · [Transferring Mario Kart Wii saves and Miis from Dolphin](https://www.reddit.com/r/AynThor/comments/1y6sb51/step_by_step_transfer_mkmkrr_and_miis_from/)
